@@ -3,7 +3,7 @@ Many organizations use servers for many purposes. One of these is creating an en
 
 In this scenario, we will use a virtual machine in Microsoft Azure to simulate a physical server.
 
-**Step 1:** Go to [Microsoft Azure](https://portal.azure.com) and log in with your outlook account. If you don't have one, you need to register.
+- Step 1: Go to [Microsoft Azure](https://portal.azure.com) and log in with your outlook account. If you don't have one, you need to register.
 
 *Note for someone who never used Azure:*
 
@@ -21,4 +21,4 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 *So remember, if you want to keep it all cheap - after you have done your home lab - delete all files. I will show you how to later.*
 
-Step 2:
+- Step 2:
