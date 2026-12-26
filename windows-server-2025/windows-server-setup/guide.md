@@ -15,6 +15,6 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 >
 > *You also pay for **STORING** everything. Once you have closed your VM, they are not deleted and you have to do it manually. Otherwise you will pay for storing them in the cloud and once you forget about them for a couple of month - [you might get a big bill](https://www.reddit.com/r/AZURE/comments/1arbror/ever_run_up_a_big_cloud_bill_by_accident_tell_me/).*
 >
-> *So remember, if you want to keep it all cheap - after you have done your home lab - delete all files. I will show you how to later.*
+> *So remember: if you want to keep it all cheap -> after you have done your home lab - delete all files. I will show you how to later.*
 
 - Step 2:
