@@ -2,3 +2,16 @@
 Many organizations use servers for many purposes. One of these is creating an environment that helps manage, operate and support a company's network. One of the tools that can be used for this is Microsoft Windows Server, which provides many useful features. This guide focuses on this operating system and shows how to set up such a server.
 
 In this scenario, a virtual machine in Microsoft Azure will be used to simulate a physical server.
+
+Step 1: Go to https://portal.azure.com and log in with your outlook account. If you don't have one, you need to register.
+
+*Note for someone who never used Azure:*
+If you have never used Microsoft Azure, you should know some things about pricing.
+MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use. It means that, there are couple of features (for e.g support), that you pay for instantly after you select them to use. 
+Virtual Machines are not that expensive. If you are setting up a VM with Windows Server, where you will learn for e.g. Active Directory and you will use it for couple of hours - you are goona pay something around 2-5 €, which is not expensive for a home lab. 
+But there's a catch. 
+You also pay for STORING everything. 
+Once you have closed your VM, they are not deleted and you have to do it manually. Otherwise you will pay for storing them in the cloud and once you forget about them for a couple of month - you might get a big bill (https://www.reddit.com/r/AZURE/comments/1arbror/ever_run_up_a_big_cloud_bill_by_accident_tell_me/). 
+So remember, if you want to keep it all cheap - after you have done your home lab - delete all files. I will show you how to later.
+
+Step 2:
