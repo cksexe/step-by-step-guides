@@ -6,6 +6,7 @@ In this scenario, a virtual machine in Microsoft Azure will be used to simulate 
 Step 1: Go to https://portal.azure.com and log in with your outlook account. If you don't have one, you need to register.
 
 *Note for someone who never used Azure:*
+
 If you have never used Microsoft Azure, you should know some things about pricing.
 MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use. It means that, there are couple of features (for e.g support), that you pay for instantly after you select them to use. 
 Virtual Machines are not that expensive. If you are setting up a VM with Windows Server, where you will learn for e.g. Active Directory and you will use it for couple of hours - you are goona pay something around 2-5 €, which is not expensive for a home lab. 
