@@ -7,7 +7,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 > ***Note for someone who never used Azure:***
 > 
-> *You should know some things about pricing. MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use, but there are couple of features (for e.g support), that you pay for instantly after you select them to use.*
+> *You should know some things about pricing. MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use, but there are couple of features (for e.g support), that you pay for instantly after you select them to use. So please, read what you click on.*
 >
 > *Virtual Machines are not that expensive. If you are setting up a VM with Windows Server, where you will learn for e.g. Active Directory and you will use it for couple of hours - you are gonna pay something around 2-5 €, which is not expensive for a home lab.*
 >
