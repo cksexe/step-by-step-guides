@@ -6,8 +6,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 - Step 1: Go to [Microsoft Azure](https://portal.azure.com) and log in with your outlook account. If you don't have one, you need to register.
 
 > *Note for someone who never used Azure:*
-
-> *If you have never used Microsoft Azure, you should know some things about pricing.*
+*If you have never used Microsoft Azure, you should know some things about pricing.*
 
 *MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use. It means that, there are couple of features (for e.g support), that you pay for instantly after you select them to use.*
 
