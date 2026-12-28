@@ -30,7 +30,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 - Step 4: Fill out the form. I will explain below each point.
 
-Subscription & Resource group:
+  Subscription & Resource group:
 
 Virtual machine name:
 
