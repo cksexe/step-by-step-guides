@@ -57,3 +57,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
   Licensing: If you ever bought Windows Server license, you can get some discount. Otherwise, don't click on checkbox.
 
   **At the end, it should look like this:**
+
+  ![Basics Tab 1](/../main/windows-server-2025/windows-server-setup/assets/images/4.png)
+
+  ![Basics Tab 2](/..//main/windows-server-2025/windows-server-setup/assets/images/5.png)
