@@ -66,4 +66,4 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   - Step 6: If verifiction succeeded, click on create button.
  
-  ![Review + create Tab](/../)
+  ![Review + create Tab](/../main/windows-server-2025/windows-server-setup/assets/images/6.png)
