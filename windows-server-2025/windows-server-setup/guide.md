@@ -26,4 +26,4 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 - Step 3: Aim your cursor on Virtual machine section and click on "Create" button.
 
-![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3.png)
+![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3-1.png)
