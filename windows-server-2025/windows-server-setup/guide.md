@@ -58,4 +58,4 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   Licensing:
 
-  At the end, it should look like this:
+  **At the end, it should look like this:**
