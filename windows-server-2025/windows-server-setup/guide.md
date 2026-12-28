@@ -64,6 +64,6 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   - Step 5: Click Review + create button and let Azure check if it is possible to create a VM with the settings you choosed.
 
-  - Step 6: If verifiction succeeded, click on create button. You can see on this Tab your costs per hour, which should be very small.
+  - Step 6: If verifiction succeeded, click on "create" button. You can see on this Tab your costs per hour, which should be very small.
   
   ![Review + create Tab](/../main/windows-server-2025/windows-server-setup/assets/images/6.png)
