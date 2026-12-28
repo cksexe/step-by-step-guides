@@ -32,28 +32,30 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   Subscription & Resource group:
 
-Virtual machine name:
+  Virtual machine name:
 
-Region:
+  Region:
 
-Availability options:
+  Availability options:
 
-Availability zone:
+  Availability zone:
 
-Security type:
+  Security type:
 
-Images:
+  Images:
 
-VM architecture:
+  VM architecture:
 
-Run with Azure Spot discount:
+  Run with Azure Spot discount:
 
-Size:
+  Size:
 
-Enable Hibernation:
+  Enable Hibernation:
 
-Administrator account: 
+  Administrator account: 
 
-Inbound port rules:
+  Inbound port rules:
 
-Licensing:
+  Licensing:
+
+  At the end, it should look like this:
