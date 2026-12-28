@@ -36,7 +36,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   Region: Choose a region that you are the closest to.
 
-  Availability options: Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differencies, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
+  Availability options: Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differences, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
 
   Availability zone:
 
