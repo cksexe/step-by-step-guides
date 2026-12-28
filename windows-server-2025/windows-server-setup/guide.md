@@ -27,3 +27,33 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 - Step 3: Aim your cursor on Virtual machine section and click on "Create" button.
 
 ![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3-1.png)
+
+- Step 4: Fill out the form. I will explain below each point.
+
+Subscription & Resource group:
+
+Virtual machine name:
+
+Region:
+
+Availability options:
+
+Availability zone:
+
+Security type:
+
+Images:
+
+VM architecture:
+
+Run with Azure Spot discount:
+
+Size:
+
+Enable Hibernation:
+
+Administrator account: 
+
+Inbound port rules:
+
+Licensing:
