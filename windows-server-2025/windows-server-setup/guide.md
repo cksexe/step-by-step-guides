@@ -30,31 +30,31 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 - Step 4: Fill out the form or just copy my settings from the screenshot. I will explain below each point.
 
-  Subscription & Resource group: In Azure it is possible to create many subscriptions, e.g. to organize specific resources into specific subscriptions for better cost tracking. By default, you should have only one "Azure subscription 1". You can keep it like that. The resource group acts like a folder for every item that your VM needs to be working, like the VM itself, network settings and others. By default, Azure will create a "(New) Resource group" You can leave it like it is, but if you want to name it differently, feel free to do that.
+  **Subscription & Resource group:** In Azure it is possible to create many subscriptions, e.g. to organize specific resources into specific subscriptions for better cost tracking. By default, you should have only one "Azure subscription 1". You can keep it like that. The resource group acts like a folder for every item that your VM needs to be working, like the VM itself, network settings and others. By default, Azure will create a "(New) Resource group" You can leave it like it is, but if you want to name it differently, feel free to do that.
 
-  Virtual machine name: Basically it is your Virtual Machine name.
+  **Virtual machine name:** Basically it is your Virtual Machine name.
 
-  Region: Choose a region that you are the closest to.
+  **Region:** Choose a region that you are the closest to.
 
-  Availability options: Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differences, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
+  **Availability options:** Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differences, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
 
-  Availability zone: Logical container where you can put anything you want, like a box. Of course, there is more depth to that. Choose whichever you want.
+  **Availability zone:** Logical container where you can put anything you want, like a box. Of course, there is more depth to that. Choose whichever you want.
 
-  Security type: Form lets you select different security features.
+  **Security type:** Form lets you select different security features.
 
-  Images: Operating System list. The one you choose will be installed on your VM.
+  **Images:** Operating System list. The one you choose will be installed on your VM.
 
-  VM architecture: Azure lets you choose CPU architecture between Arm64 and x64. The main difference between ARM64 and x64 is their CPU design. Both are 64-bit architectures, but ARM64 characterizes with power efficiency and integration, while x64 is built for broad legacy compatibility and heavy peak workloads.
+  **VM architecture:** Azure lets you choose CPU architecture between Arm64 and x64. The main difference between ARM64 and x64 is their CPU design. Both are 64-bit architectures, but ARM64 characterizes with power efficiency and integration, while x64 is built for broad legacy compatibility and heavy peak workloads.
   
-  Run with Azure Spot discount: It's an option that reduces price up to 90% off, but there's no SLA.
+  **Run with Azure Spot discount:** It's an option that reduces price up to 90% off, but there's no SLA.
 
-  Size: Azure lets you choose resources for your VM. You can check how much does each resource position costs. Don't be scared about the price, VM works with the pay-as-you-go model, which I described before.
+  **Size:** Azure lets you choose resources for your VM. You can check how much does each resource position costs. Don't be scared about the price, VM works with the pay-as-you-go model, which I described before.
 
-  Administrator account: Type in your credentials for your VM machine. Don't forget them, otherwise you won't be able to use your machine.
+  **Administrator account:** Type in your credentials for your VM machine. Don't forget them, otherwise you won't be able to use your machine.
 
-  Inbound port rules: Click none. What it does is you can open some ports for remote access like Remote Desktop Protocol (RDP).
+  **Inbound port rules:** Click none. What it does is you can open some ports for remote access like Remote Desktop Protocol (RDP).
 
-  Licensing: If you ever bought Windows Server license, you can get some discount. Otherwise, don't click on checkbox.
+  **Licensing:** If you ever bought Windows Server license, you can get some discount. Otherwise, don't click on checkbox.
 
   **At the end, it should look like this:**
 
