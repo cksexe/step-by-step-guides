@@ -28,24 +28,23 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 ![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3-1.png)
 
-- Step 4: Fill out the form. I will explain below each point.
+- Step 4: Fill out the form. I will explain below each point.\
+Subscription & Resource group: In Azure it is possible to create many subscription positions for e.g. to organise all resources to different subscriptions. By default you should have only one "Azure subscription 1". You can keep it like that. Resource group acts like a folder for every item that your VM needs to be working like VM itself, network settings and others. By default Azure will create "(New) Resource group". You can leave it like it is, but if you want to name it differently, feel free to do that.
 
-  Subscription & Resource group:
+  Virtual machine name: Basically it is your Virtual Machine name.
 
-  Virtual machine name:
-
-  Region:
+  Region: Choose a region that you are the closest to.
 
   Availability options:
 
   Availability zone:
 
-  Security type:
+  Security type: Lets you choose different security features, which are described when you are trying to select one of the options.
 
-  Images:
+  Images: Operating System list. The one you choose will be installed on your VM.
 
-  VM architecture:
-
+  VM architecture: Azure lets you choose CPU architecture between Arm64 and x64. The main difference between ARM64 and x64 is their underlying CPU design—both are 64-bit architectures, but ARM64 is built on RISC for power efficiency and integration, while x64 (also called x86-64) is built on CISC for broad legacy compatibility and heavy peak workloads
+  
   Run with Azure Spot discount:
 
   Size:
