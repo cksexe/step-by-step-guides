@@ -30,13 +30,13 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 - Step 4: Fill out the form. I will explain below each point.
 
-  Subscription & Resource group: In Azure it is possible to create many subscription positions for e.g. to organise all resources to different subscriptions. By default you should have only one "Azure subscription 1". You can keep it like that. Resource group acts like a folder for every item that your VM needs to be working like VM itself, network settings and others. By default Azure will create "(New) Resource group". You can leave it like it is, but if you want to name it differently, feel free to do that.
+  Subscription & Resource group: In Azure it is possible to create many subscriptions, e.g. to organize specific resources into specific subscriptions for better cost tracking. By default, you should have only one "Azure subscription 1". You can keep it like that. The resource group acts like a folder for every item that your VM needs to be working, like the VM itself, network settings and others. By default, Azure will create a "(New) Resource group" You can leave it like it is, but if you want to name it differently, feel free to do that.
 
   Virtual machine name: Basically it is your Virtual Machine name.
 
   Region: Choose a region that you are the closest to.
 
-  Availability options:
+  Availability options: Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differencies, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
 
   Availability zone:
 
