@@ -18,4 +18,4 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 >
 > *If you are a student and want to keep it cheap, delete all resources after you have done your home lab.*
 
-- Step 2:
+- Step 2: Click on the "Show portal menu" button in the top left corner and click on "Create a resource" button.
