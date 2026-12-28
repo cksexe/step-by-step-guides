@@ -61,3 +61,9 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
   ![Basics Tab 1](/../main/windows-server-2025/windows-server-setup/assets/images/4.png)
 
   ![Basics Tab 2](/..//main/windows-server-2025/windows-server-setup/assets/images/5.png)
+
+  - Step 5: Click Review + create button and let Azure check if it is possible to create a VM with the settings you choosed.
+
+  - Step 6: If verifiction succeeded, click on create button.
+ 
+  ![Review + create Tab](/../)
