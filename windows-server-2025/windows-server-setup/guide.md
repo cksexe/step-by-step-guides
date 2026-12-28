@@ -23,3 +23,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 ![Show portal menu button](/../main/windows-server-2025/windows-server-setup/assets/images/1.png)
 
 ![Create a resource button](/../main/windows-server-2025/windows-server-setup/assets/images/2.png)
+
+- Step 3: Aim your cursor on Virtual machine section and click on "Create" button.
+
+![VM create button]
