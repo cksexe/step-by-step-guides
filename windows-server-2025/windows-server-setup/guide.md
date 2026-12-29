@@ -67,3 +67,18 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
   - Step 6: If verifiction succeeded, click on "create" button. You can see on this Tab your costs per hour, which should be very small.
   
   ![Review + create Tab](/../main/windows-server-2025/windows-server-setup/assets/images/6.png)
+
+  - Step 7: Wait till deployment is complete. Once deployment is over, don't run it yet. It is good time to set your ip machine for static e.g. if you want your server to be a domain controler.
+ 
+  - Step 8: To configure your ip machine for static, you need to follow this path: click on "go to resource" button or search for your VM by name -> on the left click "Networking" Tab -> Click on "Network settings" -> click on your Network interface / IP configuration section.
+ 
+  ![Go to resource button](/../main/windows-server-2025/windows-server-setup/assets/images/7.png)
+
+  ![Networking Tab](/../main/windows-server-2025/windows-server-setup/assets/images/8.png)
+
+  ![Network interface section](/../main/windows-server-2025/windows-server-setup/assets/images/9.png)
+
+  - Step 9: Click on your config name (should be named "ipconfig1" by default) and on your freshly opened tab on the left, set allocation to static and save.
+
+  ![IP config Tab](/../main/windows-server-2025/windows-server-setup/assets/images/10.png)
+    
