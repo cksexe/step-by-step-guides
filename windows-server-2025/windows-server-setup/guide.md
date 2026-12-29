@@ -141,6 +141,6 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
  ![Restaring service](/../main/windows-server-2025/windows-server-setup/assets/images/27.png)
  
-- Step 23: As you can see, it worked. Windows Server is ready to go! Now you can work with Active Directory and configure anything you want.
+- Step 23: As you can see, it worked. Windows Server is ready to go! Now you can promote this server to a domain controler and work with Active Directory and configure anything you want.
 
  ![Main page](/../main/windows-server-2025/windows-server-setup/assets/images/28.png)
