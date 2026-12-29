@@ -81,4 +81,9 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
   - Step 9: Click on your config name (should be named "ipconfig1" by default) and on your freshly opened tab on the right, set allocation to static and save.
 
   ![IP config Tab](/../main/windows-server-2025/windows-server-setup/assets/images/10.png)
-    
+
+  - Step 10: Now we need to go back to the overview tab of VM. Now we can launch our VM. Click on "Connect" button and click on "Connect via Bastion". Choose Standard SKU and Deploy Bastion.
+ 
+  ![Connect via Bastion](/../main/windows-server-2025/windows-server-setup/assets/images/11.png)
+
+  ![Deploy Bastion](/../main/windows-server-2025/windows-server-setup/assets/images/12.png)
