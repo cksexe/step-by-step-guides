@@ -82,8 +82,48 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   ![IP config Tab](/../main/windows-server-2025/windows-server-setup/assets/images/10.png)
 
-  - Step 10: Now we need to go back to the overview tab of VM. Now we can launch our VM. Click on "Connect" button and click on "Connect via Bastion". Choose Standard SKU and Deploy Bastion.
+  - Step 10: Now we need to go back to the overview tab of VM. Now we can launch our VM. Click on "Connect" button and click on "Connect via Bastion". Choose Standard SKU and Deploy Bastion. It might take a while.
  
   ![Connect via Bastion](/../main/windows-server-2025/windows-server-setup/assets/images/11.png)
 
   ![Deploy Bastion](/../main/windows-server-2025/windows-server-setup/assets/images/12.png)
+
+  - Step 11: Type in your credentials and connect.
+
+  ![Logging in to VM](/../main/windows-server-2025/windows-server-setup/assets/images/13.png)
+
+ - Step 12: Your VM should open on new tab of your browser. After it loads, you should see some configuration OS questions.
+
+  ![OS Configuration](/../main/windows-server-2025/windows-server-setup/assets/images/14.png)
+
+ - Step 13: Now you should see your OS booted and your Server Manager Dashbord with a pop-up about Azure Arc. You can close this pop-up. It's time to configure your Windows Server. Click on manage button on top-right corner of your screen and click od "Add Roles and features".
+
+  ![Server Manager](/../main/windows-server-2025/windows-server-setup/assets/images/15.png)
+
+  ![Adding roles and features](/../main/windows-server-2025/windows-server-setup/assets/images/16.png)
+
+ - Step 14: Now you should have a configuration walkthrough tab of your Windows Server. Every step you will get guidelines about configurating your Server correctly (e.g. you can see on your first tab that it tells you to make your IP server static). Read and click "Next >".
+
+  ![Welcome configuration tab](/../main/windows-server-2025/windows-server-setup/assets/images/17.png)
+
+- Step 15: Choose "Role-based or feature-based installation.
+
+ ![Installation Type](/../main/windows-server-2025/windows-server-setup/assets/images/18.png)
+
+ - Step 16: Choose your server and go "Next >".
+
+  ![Server Selection](/../main/windows-server-2025/windows-server-setup/assets/images/19.png)
+
+ - Step 17: Choose roles which you want to be added on your Server. Ignore all the warnings and click continue/next.
+
+  ![Roles and features selection](/../main/windows-server-2025/windows-server-setup/assets/images/20.png)
+
+ - Step 18: For every role or feature checked, you will have a description what it does in the next tabs. You can read them if you want to know what they do or just skip them and continue till "Confirmation" tab. Once you get there, click "Install" button.
+
+  ![Installing roles and features](/../main/windows-server-2025/windows-server-setup/assets/images/21.png)
+
+ - Step 19: Now you need to give it a couple of minutes to install. Once it's done, you can safely click "Close" button.
+
+ ![Further installion](/../main/windows-server-2025/windows-server-setup/assets/images/22.png)
+
+ ![Closing installation tab](/../main/windows-server-2025/windows-server-setup/assets/images/23.png)
