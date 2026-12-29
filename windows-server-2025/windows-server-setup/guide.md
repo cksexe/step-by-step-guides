@@ -137,4 +137,10 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
   ![Some Troubleshooting](/../main/windows-server-2025/windows-server-setup/assets/images/25.png)
   ![Local Server Services Tab](/../main/windows-server-2025/windows-server-setup/assets/images/26.png)
 
- - Step 22: It shows that InventorySvc service has stopped. Lets try to restart it. 
+ - Step 22: It shows that InventorySvc service has stopped. Lets try to restart it.
+
+ ![Restaring service](/../main/windows-server-2025/windows-server-setup/assets/images/27.png)
+ 
+- Step 23: As you can see, it worked. Windows Server is ready to go! Now you can work with Active Directory and configure anything you want.
+
+ ![Main page](/../main/windows-server-2025/windows-server-setup/assets/images/28.png)
