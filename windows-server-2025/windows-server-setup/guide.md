@@ -124,6 +124,17 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
  - Step 19: Now you need to give it a couple of minutes to install. Once it's done, you can safely click "Close" button.
 
- ![Further installion](/../main/windows-server-2025/windows-server-setup/assets/images/22.png)
+  ![Further installion](/../main/windows-server-2025/windows-server-setup/assets/images/22.png)
 
- ![Closing installation tab](/../main/windows-server-2025/windows-server-setup/assets/images/23.png)
+  ![Closing installation tab](/../main/windows-server-2025/windows-server-setup/assets/images/23.png)
+
+ - Step 20: Now I highly recommend to restart your machine for a good measure.
+
+  ![Restarting VM](/../main/windows-server-2025/windows-server-setup/assets/images/24.png)
+
+ - Step 21: As you can see I had some errors on Local Server and All Servers Tabs. Lets try to troubleshoot it. I clicked on services on local server tab and clicked on "Go To Local Server".
+
+  ![Some Troubleshooting](/../main/windows-server-2025/windows-server-setup/assets/images/25.png)
+  ![Local Server Services Tab](/../main/windows-server-2025/windows-server-setup/assets/images/26.png)
+
+ - Step 22: It shows that InventorySvc service has stopped. Lets try to restart it. 
