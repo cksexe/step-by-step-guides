@@ -78,7 +78,7 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
   ![Network interface section](/../main/windows-server-2025/windows-server-setup/assets/images/9.png)
 
-  - Step 9: Click on your config name (should be named "ipconfig1" by default) and on your freshly opened tab on the left, set allocation to static and save.
+  - Step 9: Click on your config name (should be named "ipconfig1" by default) and on your freshly opened tab on the right, set allocation to static and save.
 
   ![IP config Tab](/../main/windows-server-2025/windows-server-setup/assets/images/10.png)
     
