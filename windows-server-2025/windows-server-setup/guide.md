@@ -157,4 +157,4 @@ In this guide, we created a virtual machine with Windows Server 2025 in Microsof
 
 Our server is now ready for further configuration. For example, we can promote it to a domain controller and set up an Active Directory domain.
 
-**Don't forget to clean up.** When we finish our lab, we should delete the resource group to remove the VM and the other resources in it, including Azure Bastion. First, we need to make sure there's nothing in that group we still need. Stopping the VM doesn't stop Bastion charges.
+**Don't forget to clean up if this is your one time lab.** When we finish our lab, we should delete the resource group to remove the VM and the other resources in it, including Azure Bastion. First, we need to make sure there's nothing in that group we still need. Stopping the VM doesn't stop Bastion charges.
