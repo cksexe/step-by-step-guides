@@ -54,7 +54,7 @@ So please, read what you click on.*
 
   **Inbound port rules:** Click none. What it does is you can open some ports for remote access, like Remote Desktop Protocol (RDP).
 
-  **Licensing:** If you ever bought Windows Server license, you can get some discount. Otherwise, don't click on checkbox.
+  **Licensing:** If you ever bought a Windows Server license, you can get a discount. Otherwise, don't click on the checkbox.
 
   **At the end, it should look like this:**
 
