@@ -26,7 +26,7 @@ So please, read what you click on.*
 
 - Step 3: Aim your cursor on the Virtual Machine section and click on "Create" button.
 
-![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3-1.png)
+![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3.png)
 
 - Step 4: Fill out the form or just copy my settings from the screenshot. I will explain below each point.
 
