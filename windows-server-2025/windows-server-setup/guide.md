@@ -32,7 +32,7 @@ So please, read what you click on.*
 
   **Subscription & Resource group:** In Azure it is possible to create many subscriptions, e.g. to organize specific resources into specific subscriptions for better cost tracking. By default, you should have only one "Azure subscription 1". You can keep it like that. The resource group acts like a folder for every item that your VM needs to work, like the VM itself, network settings and others. By default, Azure will create a "(New) Resource group". You can leave it like it is, but if you want to name it differently, feel free to do that.
 
-  **Virtual machine name:** Basically it is your Virtual Machine name.
+  **Virtual machine name:** Basically, it is your Virtual Machine name.
 
   **Region:** Choose a region that you are the closest to.
 
