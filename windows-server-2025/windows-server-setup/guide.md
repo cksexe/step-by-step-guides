@@ -48,7 +48,7 @@ So please, read what you click on.*
   
   **Run with Azure Spot discount:** It's an option that reduces price up to 90% off, but there's no SLA.
 
-  **Size:** Azure lets you choose resources for your VM. You can check how much does each resource position costs. Don't be scared about the price, VM works with the pay-as-you-go model, which I described before.
+  **Size:** Azure lets you choose resources for your VM. You can check how much each resource position costs. Don't be scared about the price, VM works with the pay-as-you-go model, which I described before.
 
   **Administrator account:** Type in your credentials for your VM machine. Don't forget them, otherwise you won't be able to use your machine.
 
