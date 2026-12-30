@@ -3,7 +3,7 @@ Many organizations use servers for many purposes. One of these is creating an en
 
 In this scenario, we will use a virtual machine in Microsoft Azure to simulate a physical server.
 
-- Step 1: Go to [Microsoft Azure](https://portal.azure.com) and log in with your Microsoft account. If you don't have one, you need to register.
+- Step 1: Go to [Microsoft Azure](https://portal.azure.com) and log in to your Microsoft account. If you don't have one, you need to register.
 
 > ***Note for someone who has never used Azure:***
 > 
