@@ -36,7 +36,7 @@ So please, read what you click on.*
 
   **Region:** Choose a region that you are the closest to.
 
-  **Availability options:** Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might be not available in your region. If you want to learn more differences, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
+  **Availability options:** Choose Availability zone. It is all about SLA (Service Level Agreement). Zone is better, but it might not be available in your region. If you want to learn more about the differences, move to this *[article](https://techcommunity.microsoft.com/blog/itopstalkblog/understanding-availability-sets-and-availability-zones/1992518)*.
 
   **Availability zone:** Logical container where you can put anything you want, like a box. Of course, there is more depth to that. Choose whichever you want.
 
