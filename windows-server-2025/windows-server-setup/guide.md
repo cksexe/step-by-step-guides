@@ -24,7 +24,7 @@ So please, read what you click on.*
 
 ![Create a resource button](/../main/windows-server-2025/windows-server-setup/assets/images/2.png)
 
-- Step 3: Aim your cursor on Virtual machine section and click on "Create" button.
+- Step 3: Aim your cursor on the Virtual Machine section and click on "Create" button.
 
 ![VM create button](/../main/windows-server-2025/windows-server-setup/assets/images/3-1.png)
 
