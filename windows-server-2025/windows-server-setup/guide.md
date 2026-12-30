@@ -56,7 +56,7 @@ So please, read what you click on.*
 
   **Licensing:** If you ever bought a Windows Server license, you can get a discount. Otherwise, don't click on the checkbox.
 
-  **At the end, it should look like this:**
+  **In the end, it should look like this:**
 
   ![Basics Tab 1](/../main/windows-server-2025/windows-server-setup/assets/images/4.png)
 
