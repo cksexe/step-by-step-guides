@@ -68,9 +68,9 @@ So please, read what you click on.*
   
   ![Review + create Tab](/../main/windows-server-2025/windows-server-setup/assets/images/6.png)
 
-  - Step 7: Wait till deployment is complete. Once deployment is over, don't run it yet. It is good time to set your ip machine for static e.g. if you want your server to be a domain controler.
+  - Step 7: Wait till deployment is complete. Once deployment is over, don't run it yet. It is a good time to set your IP machine for static, e.g. if you want your server to be a domain controller.
  
-  - Step 8: To configure your IP machine for static, you need to follow this path: click on "go to resource" button or search for your VM by name -> on the left of your screen click "Networking" Tab -> Click on "Network settings" -> click on your Network interface / IP configuration section.
+  - Step 8: To configure your IP machine for static, you need to follow this path: click on the "go to resource" button or search for your VM by name -> on the left of your screen click "Networking" tab -> Click on "Network settings" -> click on your Network interface / IP configuration section.
  
   ![Go to resource button](/../main/windows-server-2025/windows-server-setup/assets/images/7.png)
 
@@ -92,21 +92,21 @@ So please, read what you click on.*
 
   ![Logging in to VM](/../main/windows-server-2025/windows-server-setup/assets/images/13.png)
 
- - Step 12: Your VM should open on new tab of your browser. After it loads, you should see some configuration OS questions.
+ - Step 12: Your VM should open in a new tab of your browser. After it loads, you should see some OS configuration questions.
 
   ![OS Configuration](/../main/windows-server-2025/windows-server-setup/assets/images/14.png)
 
- - Step 13: Now you should see your OS booted and your Server Manager Dashbord with a pop-up about Azure Arc. You can close this pop-up. It's time to configure your Windows Server. Click on manage button on top-right corner of your screen and click od "Add Roles and features".
+ - Step 13: Now you should see your OS booted and your Server Manager Dashboard with a pop-up about Azure Arc. You can close this pop-up. It's time to configure your Windows Server. Click on the manage button in the top-right corner of your screen and click on "Add Roles and Features."
 
   ![Server Manager](/../main/windows-server-2025/windows-server-setup/assets/images/15.png)
 
   ![Adding roles and features](/../main/windows-server-2025/windows-server-setup/assets/images/16.png)
 
- - Step 14: Now you should have a configuration walkthrough tab of your Windows Server. Every step you will get guidelines about configurating your Server correctly (e.g. you can see on your first tab that it tells you to make your IP server static). Read and click "Next >".
+ - Step 14: Now you should have a configuration walkthrough tab of your Windows Server. Every step, you will get guidelines about configuring your server correctly (e.g. you can see on your first tab that it tells you to make your IP server static). Read and click "Next >".
 
   ![Welcome configuration tab](/../main/windows-server-2025/windows-server-setup/assets/images/17.png)
 
-- Step 15: Choose "Role-based or feature-based installation.
+- Step 15: Choose "Role-based or feature-based installation".
 
  ![Installation Type](/../main/windows-server-2025/windows-server-setup/assets/images/18.png)
 
@@ -118,7 +118,7 @@ So please, read what you click on.*
 
   ![Roles and features selection](/../main/windows-server-2025/windows-server-setup/assets/images/20.png)
 
- - Step 18: For every role or feature checked, you will have a description what it does in the next tabs. You can read them if you want to know what they do or just skip them and continue till "Confirmation" tab. Once you get there, click "Install" button.
+ - Step 18: For every role or feature checked, you will have a description what it does in the next tabs. You can read them, if you want to know what they do or just skip them and continue till "Confirmation" tab. Once you get there, click "Install" button.
 
   ![Installing roles and features](/../main/windows-server-2025/windows-server-setup/assets/images/21.png)
 
@@ -141,6 +141,6 @@ So please, read what you click on.*
 
  ![Restaring service](/../main/windows-server-2025/windows-server-setup/assets/images/27.png)
  
-- Step 23: As you can see, it worked. Windows Server is ready to go! Now you can promote this server to a domain controler and work with Active Directory and configure anything you want.
+- Step 23: As you can see, it worked. Windows Server is ready to go! Now you can promote this server to a domain controller and work with Active Directory and configure anything you want.
 
  ![Main page](/../main/windows-server-2025/windows-server-setup/assets/images/28.png)
