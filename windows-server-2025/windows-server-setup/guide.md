@@ -7,14 +7,14 @@ In this scenario, we will use a virtual machine in Microsoft Azure to simulate a
 
 > ***Note for someone who has never used Azure:***
 > 
-> *You should know some things about pricing. MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use, but there are a couple of features (e.g. support) that you pay for instantly after you select and approve them.\
-> So please, read what you click on.*
+> *You should know some things about pricing. MS Azure mostly works with a Pay-As-You-Go model, which basically means that you pay for something that you use, but there are a couple of features (e.g. support) that you pay for instantly after you select and approve them.
+So please, read what you click on.*
 >
-> *Virtual Machines are not that expensive. If you are setting up a VM with Windows Server, where you will learn e.g. Active Directory and you will use it for a couple of hours - you are going to pay around €2-5, which is not expensive for a home lab.*
+> *Virtual Machines are not that expensive. If you are setting up a VM with Windows Server, where you will learn, e.g. Active Directory, and you will use it for a couple of hours - you are going to pay around €2-5, which is not expensive for a home lab.*
 >
 > ***But there's a catch.***
 >
-> *You also pay for **STORING** everything. Once you close your VM, it is not deleted and you have to do it manually. Otherwise you will pay for storing it in the cloud and once you forget about it for a couple of months - [you might get a big bill](https://www.reddit.com/r/AZURE/comments/1arbror/ever_run_up_a_big_cloud_bill_by_accident_tell_me/).*
+> *You also pay for STORING everything. Once you close your VM, it is not deleted, and you have to do it manually. Otherwise, you will pay for storing it in the cloud and once you forget about it for a couple of months - [you might get a big bill](https://www.reddit.com/r/AZURE/comments/1arbror/ever_run_up_a_big_cloud_bill_by_accident_tell_me/).*
 >
 > *If you are a student and want to keep it cheap, delete all resources after you have done your home lab.*
 
