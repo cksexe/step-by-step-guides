@@ -52,7 +52,7 @@ So please, read what you click on.*
 
   **Administrator account:** Type in your credentials for your VM machine. Don't forget them, otherwise you won't be able to use your machine.
 
-  **Inbound port rules:** Click none. What it does is you can open some ports for remote access like Remote Desktop Protocol (RDP).
+  **Inbound port rules:** Click none. What it does is you can open some ports for remote access, like Remote Desktop Protocol (RDP).
 
   **Licensing:** If you ever bought Windows Server license, you can get some discount. Otherwise, don't click on checkbox.
 
