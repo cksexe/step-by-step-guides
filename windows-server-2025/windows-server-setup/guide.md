@@ -144,3 +144,17 @@ So please, read what you click on.*
 - Step 23: As you can see, it worked. Windows Server is ready to go! Now you can promote this server to a domain controller and work with Active Directory and configure anything you want.
 
  ![Main page](/../main/windows-server-2025/windows-server-setup/assets/images/28.png)
+
+## Summary
+
+In this guide, we created a virtual machine with Windows Server 2025 in Microsoft Azure. We:
+
+- created and configured the VM,
+- set a static private IP address,
+- connected to the server using Azure Bastion,
+- installed several roles and features using Server Manager, including Active Directory Domain Services,
+- fixed a stopped service.
+
+Our server is now ready for further configuration. For example, we can promote it to a domain controller and set up an Active Directory domain.
+
+**Don't forget to clean up.** When we finish our lab, we should delete the resource group to remove the VM and the other resources in it, including Azure Bastion. First, we need to make sure there's nothing in that group we still need. Stopping the VM doesn't stop Bastion charges.
