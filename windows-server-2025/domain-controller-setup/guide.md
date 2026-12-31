@@ -5,3 +5,5 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 - Step 1: When you set up your Windows Server correctly, you should have in the top right corner a attention sign close to the flag icon. After you click that, you can see a "Post-deployment Configuration" and a hyperlink "Promote this server to a domain controller". Lets click that.
 
 [DC Configuration](1.png)
+
+- Step 2: The first thing to configure is a deployment operation. Basically, we have three options to choose depending on what we want, but in this scenario we choose "Add a new forest" because we haven't set up a domain before. Also, we need to name our new forest. After that, click the "Next >" button.
