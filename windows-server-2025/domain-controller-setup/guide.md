@@ -33,3 +33,9 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 - Step 8: This is the moment, where the installation of your Domain Controller (DC) will begin. Once it loads, click "Install". It might take a while and you will have to restart your server.
 
 [Installation initiation](8.png)
+
+- Step 9: After it boots back, installation is done. What might be surprising at first, we didn't get any information about that. Let's check if we set up a Domain Controller. Let's use our Windows search tab and search for "Active Directory". As you can see, we have modules installed, like "Active Directory Users and Computers". When you open it, you can see that our "forest" is installed, and we can see a bunch of folders in it, but we shouldn't call them folders. In Active Directory, we call them Organizational Unit (OU). Now it is also possible to create some users, join PCs to our domain, make policies and basically organize our network, but we will do that in the next guide.
+
+[Active Directory features](9.png)
+
+[AD Users and Computers](10.png)
