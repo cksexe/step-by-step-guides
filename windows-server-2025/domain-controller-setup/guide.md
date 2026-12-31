@@ -30,6 +30,6 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 
 [Review](7.png)
 
-- Step 8: This is the moment, where the installation of your Domain Controller (DC) will begin. Once it loads, click "Install". It might take a while.
+- Step 8: This is the moment, where the installation of your Domain Controller (DC) will begin. Once it loads, click "Install". It might take a while and you will have to restart your server.
 
 [Installation initiation](8.png)
