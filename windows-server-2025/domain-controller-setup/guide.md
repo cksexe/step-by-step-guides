@@ -21,3 +21,15 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 - Step 5: We can choose the NetBIOS domain name, but you should leave it by default. If the default name causes some conflicts with your already working infrastructure or some policies require you to change it, then it might be a scenario to think about it, but otherwise - it is not recommended.
 
 [Additional options](5.png)
+
+- Step 6: Same as in the previous step, leave these by default.
+
+[Paths](6.png)
+
+- Step 7: Now you can review everything that you have chosen. Click "Next >".
+
+[Review](7.png)
+
+- Step 8: This is the moment, where the installation of your Domain Controller (DC) will begin. Once it loads, click "Install". It might take a while.
+
+[Installation initiation](8.png)
