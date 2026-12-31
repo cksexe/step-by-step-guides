@@ -4,38 +4,38 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 
 - Step 1: When you set up your Windows Server correctly, you should have in the top right corner a attention sign close to the flag icon. After you click that, you can see a "Post-deployment Configuration" and a hyperlink "Promote this server to a domain controller". Lets click that.
 
-[DC Configuration](1.png)
+[DC Configuration](/../main/windows-server-2025/domain-controller-setup/assets/images/1.png)
 
 - Step 2: The first thing to configure is a deployment operation. Basically, we have three options to choose depending on what we want, but in this scenario we choose "Add a new forest" because we haven't set up a domain before. Also, we need to name our new forest. After that, click the "Next >" button.
 
-[Deployment options](2.png)
+[Deployment options](/../main/windows-server-2025/domain-controller-setup/assets/images/2.png)
 
 - Step 3: Now, we need to choose Domain Controller Options. I leave them as default. We also need to specify a password for restoration.
 
-[Domain Controller options](3.png)
+[Domain Controller options](/../main/windows-server-2025/domain-controller-setup/assets/images/3.png)
 
 - Step 4: Moving next, we have DNS Options, but we can skip this part because we don't have an existing DNS infrastructure.
 
-[DNS Options](4.png)
+[DNS Options](/../main/windows-server-2025/domain-controller-setup/assets/images/4.png)
 
 - Step 5: We can choose the NetBIOS domain name, but you should leave it by default. If the default name causes some conflicts with your already working infrastructure or some policies require you to change it, then it might be a scenario to think about it, but otherwise - it is not recommended.
 
-[Additional options](5.png)
+[Additional options](/../main/windows-server-2025/domain-controller-setup/assets/images/5.png)
 
 - Step 6: Same as in the previous step, leave these by default.
 
-[Paths](6.png)
+[Paths](/../main/windows-server-2025/domain-controller-setup/assets/images/6.png)
 
 - Step 7: Now you can review everything that you have chosen. Click "Next >".
 
-[Review](7.png)
+[Review](/../main/windows-server-2025/domain-controller-setup/assets/images/7.png)
 
 - Step 8: This is the moment, where the installation of your Domain Controller (DC) will begin. Once it loads, click "Install". It might take a while and you will have to restart your server.
 
-[Installation initiation](8.png)
+[Installation initiation](/../main/windows-server-2025/domain-controller-setup/assets/images/8.png)
 
 - Step 9: After it boots back, installation is done. What might be surprising at first, we didn't get any information about that. Let's check if we set up a Domain Controller. Let's use our Windows search tab and search for "Active Directory". As you can see, we have modules installed, like "Active Directory Users and Computers". When you open it, you can see that our "forest" is installed, and we can see a bunch of folders in it, but we shouldn't call them folders. In Active Directory, we call them Organizational Unit (OU). Now it is also possible to create some users, join PCs to our domain, make policies and basically organize our network, but we will do that in the next guide.
 
-[Active Directory features](9.png)
+[Active Directory features](/../main/windows-server-2025/domain-controller-setup/assets/images/9.png)
 
-[AD Users and Computers](10.png)
+[AD Users and Computers](/../main/windows-server-2025/domain-controller-setup/assets/images/10.png)
