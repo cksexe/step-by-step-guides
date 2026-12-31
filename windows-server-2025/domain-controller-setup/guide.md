@@ -7,3 +7,17 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 [DC Configuration](1.png)
 
 - Step 2: The first thing to configure is a deployment operation. Basically, we have three options to choose depending on what we want, but in this scenario we choose "Add a new forest" because we haven't set up a domain before. Also, we need to name our new forest. After that, click the "Next >" button.
+
+[Deployment options](2.png)
+
+- Step 3: Now, we need to choose Domain Controller Options. I leave them as default. We also need to specify a password for restoration.
+
+[Domain Controller options](3.png)
+
+- Step 4: Moving next, we have DNS Options, but we can skip this part because we don't have an existing DNS infrastructure.
+
+[DNS Options](4.png)
+
+- Step 5: We can choose the NetBIOS domain name, but you should leave it by default. If the default name causes some conflicts with your already working infrastructure or some policies require you to change it, then it might be a scenario to think about it, but otherwise - it is not recommended.
+
+[Additional options](5.png)
