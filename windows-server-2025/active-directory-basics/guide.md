@@ -7,3 +7,14 @@ This guide shows how to use basic Active Directory functionalities. We are going
 - create Group Policies (GPO),
 - add Users to OUs, Groups, GPOs.
 
+## How to join a computer to a Domain?
+
+## How to create Organizational Units?
+
+## How to create Groups?
+
+## How to create Group Policies (GPOs)?
+
+## How to add Users to OUs, Groups, GPOs?
+
+## Summary
