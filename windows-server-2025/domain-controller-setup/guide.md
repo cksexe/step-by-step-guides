@@ -38,7 +38,7 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 
 ![Active Directory features](/../main/windows-server-2025/domain-controller-setup/assets/images/9.png)
 
-- Step 10: When you open it, you can see that our "forest" is installed, along with several folder-like objects. In Active Directory, some of them are called containers (e.g. Users and Computers), and others are called Organizational Units (OUs), like Domain Controllers. Now we can create users, join PCs to our domain, set up policies and organize our network, but we will do that in the next guide.
+- Step 10: When you open it, you can see that our "forest" is installed, along with several folder-like objects. In Active Directory, some of them are called containers (e.g. Users and Computers), and others are called Organizational Units (OUs), like Domain Controllers. Now we can create users, join PCs to our domain, set up policies and organize our network, but we will do that in [the next guide](https://github.com/cksexe/step-by-step-guides/blob/main/windows-server-2025/active-directory-basics/guide.md).
 
 ![AD Users and Computers](/../main/windows-server-2025/domain-controller-setup/assets/images/10.png)
 
