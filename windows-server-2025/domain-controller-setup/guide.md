@@ -48,8 +48,7 @@ In this guide, we promoted our Windows Server 2025 machine to a domain controlle
 - started the promotion from Server Manager,
 - added a new forest and named it,
 - set a password for restoration,
-- left the remaining options as default,
-- installed the domain controller and restarted the server,
-- checked that everything works using "Active Directory Users and Computers".
+- installed the domain controller,
+- checked that everything works.
 
 We now have a working Active Directory domain. In the next guide, we will create users, join PCs to our domain, set up policies and organize our network.
