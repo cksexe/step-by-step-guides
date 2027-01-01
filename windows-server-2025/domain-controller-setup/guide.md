@@ -35,6 +35,7 @@ This guide aims at showing how to set up a Domain Controller after the successfu
 ![Installation initiation](/../main/windows-server-2025/domain-controller-setup/assets/images/8.png)
 
 - Step 9: After it boots back, installation is done. What might be surprising at first, we didn't get any information about that. Let's check if we set up a Domain Controller. Let's use our Windows search tab and search for "Active Directory". As you can see, we have modules installed, like "Active Directory Users and Computers".
+
 ![Active Directory features](/../main/windows-server-2025/domain-controller-setup/assets/images/9.png)
 
 - Step 10: When you open it, you can see that our "forest" is installed, along with several folder-like objects. In Active Directory, some of them are called containers (e.g. Users and Computers), and others are called Organizational Units (OUs), like Domain Controllers. Now we can create users, join PCs to our domain, set up policies and organize our network, but we will do that in the next guide.
