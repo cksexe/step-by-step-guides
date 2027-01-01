@@ -1,1 +1,1 @@
-# How to use basic Active Directory Functionalities
+# How to use basic Active Directory functionalities
